@@ -1,3 +1,3 @@
-resource "azurerm_aadb2c_directory" "name" {
+resource "resource_group" "resource" {
   
 }
